@@ -1,0 +1,41 @@
+# Dependabot — automatic dependency security updates.
+# Docs: https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuration-options-for-the-dependabot.yml-file
+#
+# TEMPLATE — uncomment the ecosystems your project uses.
+# Leave the github-actions block enabled in any repo that has a workflow.
+
+version: 2
+updates:
+  # GitHub Actions used in this repo (always recommended — workflows pin third-party actions).
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+
+  # ----- Uncomment the ecosystem(s) your stack uses -----
+
+  # Node.js (package.json in repo root)
+  # - package-ecosystem: "npm"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+  #   open-pull-requests-limit: 10
+
+  # Python (requirements.txt or pyproject.toml in repo root)
+  # - package-ecosystem: "pip"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+
+  # Docker (Dockerfile in repo root)
+  # - package-ecosystem: "docker"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"
+
+  # Go (go.mod in repo root)
+  # - package-ecosystem: "gomod"
+  #   directory: "/"
+  #   schedule:
+  #     interval: "weekly"

@@ -1,0 +1,47 @@
+# CI placeholder — replace the steps below with the commands that match your stack.
+#
+# Examples per stack (paste into the `steps` block of the `ci` job):
+#
+#   Node (pnpm):
+#     - uses: pnpm/action-setup@v4
+#       with: { version: 9 }
+#     - uses: actions/setup-node@v4
+#       with: { node-version: 20, cache: pnpm }
+#     - run: pnpm install --frozen-lockfile
+#     - run: pnpm lint
+#     - run: pnpm test
+#     - run: pnpm build
+#
+#   Python (pip + pytest + ruff):
+#     - uses: actions/setup-python@v5
+#       with: { python-version: "3.12" }
+#     - run: pip install -r requirements.txt
+#     - run: ruff check .
+#     - run: pytest --cov
+#
+#   Static site (no build):
+#     - run: echo "no build step required"
+#
+# Docs: https://docs.github.com/en/actions
+
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # TODO: replace this placeholder with your stack's lint + test + build steps.
+      - name: Placeholder
+        run: |
+          echo "CI is wired but no steps are defined yet."
+          echo "Edit .github/workflows/ci.yml and add your stack's commands."
+          echo "See examples in the comments at the top of this file."
